@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "customer": "Anjali",
+    "date": "Thu 17 Dec",
+    "items": [
+      {
+        "name": "Chocolate truffle cake",
+        "qty": 1,
+        "unit": "kg",
+        "unit_price": 800
+      }
+    ],
+    "mode": "Pickup",
+    "address": "",
+    "advance": 0,
+    "status": "Cancelled",
+    "note": "Customer cancelled at 13:05."
+  },
+  {
+    "id": 2,
+    "customer": "Rohit",
+    "date": "Fri 18 Dec",
+    "items": [
+      {
+        "name": "Red velvet cake (eggless)",
+        "qty": 0.5,
+        "unit": "kg",
+        "unit_price": 1050
+      },
+      {
+        "name": "Cupcake",
+        "qty": 12,
+        "unit": "each",
+        "unit_price": 50
+      }
+    ],
+    "mode": "Delivery",
+    "address": "HSR",
+    "advance": 0,
+    "status": "Confirmed",
+    "note": "Cupcakes updated from 6 to 12 at 11:10."
+  },
+  {
+    "id": 3,
+    "customer": "Farhan",
+    "date": "Needs clarification",
+    "items": [],
+    "mode": "Unknown",
+    "address": "",
+    "advance": 0,
+    "status": "Needs clarification",
+    "note": "“Same as last time”; previous order details unavailable."
+  },
+  {
+    "id": 4,
+    "customer": "Kavya",
+    "date": "Thu 17 Dec",
+    "items": [
+      {
+        "name": "Chocolate truffle cake",
+        "qty": 2,
+        "unit": "kg",
+        "unit_price": 800
+      },
+      {
+        "name": "Brownie",
+        "qty": 12,
+        "unit": "each",
+        "unit_price": 60
+      }
+    ],
+    "mode": "Delivery",
+    "address": "Jayanagar 4th Block",
+    "advance": 1000,
+    "status": "Confirmed",
+    "note": "₹1,000 GPay advance received."
+  },
+  {
+    "id": 5,
+    "customer": "Imran",
+    "date": "Thu 17 Dec",
+    "items": [
+      {
+        "name": "Red velvet cake",
+        "qty": 1.5,
+        "unit": "kg",
+        "unit_price": 950
+      }
+    ],
+    "mode": "Pickup",
+    "address": "",
+    "advance": 0,
+    "status": "Confirmed",
+    "note": ""
+  },
+  {
+    "id": 6,
+    "customer": "Divya",
+    "date": "Sat 19 Dec",
+    "items": [
+      {
+        "name": "Cookie jar",
+        "qty": 3,
+        "unit": "each",
+        "unit_price": 350
+      },
+      {
+        "name": "Cupcake",
+        "qty": 10,
+        "unit": "each",
+        "unit_price": 50
+      }
+    ],
+    "mode": "Delivery",
+    "address": "Koramangala",
+    "advance": 0,
+    "status": "Confirmed – verify duplicate",
+    "note": "Same order message received twice (12:20 and 15:00); counted once pending confirmation."
+  }
+]

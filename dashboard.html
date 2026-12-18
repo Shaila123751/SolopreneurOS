@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Meera's Solopreneur OS</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 24px; }
+  .container { max-width: 1050px; margin: auto; }
+  h1 { margin: 0 0 4px 0; font-size: 24px; }
+  .sub { color: #64748b; margin-bottom: 20px; font-size: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+  .card { background: white; padding: 16px 20px; border-radius: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .kpi-title { font-size: 12px; text-transform: uppercase; color: #64748b; font-weight: 600; }
+  .kpi-val { font-size: 24px; font-weight: 700; margin-top: 4px; }
+  h2 { font-size: 16px; margin: 24px 0 10px 0; color: #1e293b; }
+  table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); font-size: 14px; }
+  th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+  th { background: #f1f5f9; font-weight: 600; color: #334155; }
+  .badge { padding: 4px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+  .ok { background: #dcfce7; color: #166534; }
+  .err { background: #fee2e2; color: #991b1b; }
+  .warn { background: #fef3c7; color: #92400e; }
+  .reply-box { background: white; padding: 12px 16px; border-radius: 8px; margin-bottom: 8px; border-left: 4px solid #3b82f6; box-shadow: 0 1px 2px rgba(0,0,0,0.05); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Meera's Solopreneur OS — Evening Plan</h1>
+  <div class="sub">Generated from WhatsApp Messages (Wed, 16 Dec — Updated through 17:45)</div>
+
+  <div class="kpis">
+    <div class="card"><div class="kpi-title">Total Confirmed Revenue</div><div class="kpi-val">Rs 6,653</div></div>
+    <div class="card"><div class="kpi-title">Total Amount Paid</div><div class="kpi-val" style="color:#16a34a;">Rs 2,145</div></div>
+    <div class="card"><div class="kpi-title">Total Balance Due</div><div class="kpi-val" style="color:#dc2626;">Rs 4,508</div></div>
+  </div>
+
+  <h2>1. Order Table</h2>
+  <table>
+    <tr><th>Customer</th><th>Items</th><th>Date</th><th>Pickup / Delivery</th><th>Status</th></tr>
+    <tr><td><b>Anjali</b></td><td>1.0kg Chocolate Truffle</td><td>Thu 17 Dec</td><td>Pickup</td><td><span class="badge err">Cancelled</span></td></tr><tr><td><b>Kavya</b></td><td>2.0kg Chocolate Truffle, 12 Brownies</td><td>Thu 17 Dec</td><td>Delivery (Jayanagar 4th Block)</td><td><span class="badge ok">Confirmed</span></td></tr><tr><td><b>Imran</b></td><td>2.0kg Red Velvet</td><td>Thu 17 Dec</td><td>Pickup</td><td><span class="badge ok">Confirmed</span></td></tr><tr><td><b>Neha</b></td><td>1.0kg Chocolate Truffle</td><td>Thu 17 Dec</td><td>Delivery (JP Nagar)</td><td><span class="badge err">Rejected (Exceeds 4.0kg daily limit)</span></td></tr><tr><td><b>Rohit</b></td><td>0.5kg Red Velvet (Eggless), 12 Cupcakes</td><td>Fri 18 Dec</td><td>Delivery (HSR)</td><td><span class="badge ok">Confirmed</span></td></tr><tr><td><b>Divya</b></td><td>10 Cupcakes, 3 Cookie Jars</td><td>Sat 19 Dec</td><td>Delivery (Koramangala)</td><td><span class="badge ok">Confirmed</span></td></tr><tr><td><b>Farhan</b></td><td>Unspecified</td><td>TBD</td><td>TBD</td><td><span class="badge warn">Pending Clarification</span></td></tr><tr><td><b>Kiran</b></td><td>1.0kg Chocolate Truffle</td><td>Wed 16 Dec</td><td>Delivery</td><td><span class="badge err">Rejected (Same-day rule)</span></td></tr>
+  </table>
+
+  <h2>2. Bills & Dues (Confirmed Orders)</h2>
+  <table>
+    <tr><th>Customer</th><th>Items Subtotal</th><th>Repeat Discount</th><th>Delivery Fee</th><th>Final Bill</th><th>Paid</th><th>Due</th></tr>
+    <tr><td><b>Kavya</b></td><td>Rs 2320</td><td>-Rs 232</td><td>Rs 0</td><td><b>Rs 2088</b></td><td>Rs 1000</td><td><b>Rs 1088</b></td></tr><tr><td><b>Imran</b></td><td>Rs 1900</td><td>-Rs 0</td><td>Rs 0</td><td><b>Rs 1900</b></td><td>Rs 0</td><td><b>Rs 1900</b></td></tr><tr><td><b>Rohit</b></td><td>Rs 1065</td><td>-Rs 0</td><td>Rs 80</td><td><b>Rs 1145</b></td><td>Rs 1145</td><td><b>Rs 0</b></td></tr><tr><td><b>Divya</b></td><td>Rs 1520</td><td>-Rs 0</td><td>Rs 0</td><td><b>Rs 1520</b></td><td>Rs 0</td><td><b>Rs 1520</b></td></tr>
+  </table>
+
+  <h2>3. Daily Baking Plan (4.0 kg / Day Limit)</h2>
+  <table>
+    <tr><th>Date</th><th>Cake Weight</th><th>Capacity Status</th><th>Items to Bake</th></tr>
+    <tr><td><b>Thu 17 Dec</b></td><td>4.0 kg</td><td><span class="badge warn">OK (4.0/4.0 kg)</span></td><td>2.0kg Chocolate Truffle, 12 Brownies (Kavya) + 2.0kg Red Velvet (Imran)</td></tr><tr><td><b>Fri 18 Dec</b></td><td>0.5 kg</td><td><span class="badge warn">OK (0.5/4.0 kg)</span></td><td>0.5kg Red Velvet (Eggless), 12 Cupcakes (Rohit)</td></tr><tr><td><b>Sat 19 Dec</b></td><td>0.0 kg</td><td><span class="badge warn">OK (0.0/4.0 kg)</span></td><td>10 Cupcakes, 3 Cookie Jars (Divya)</td></tr>
+  </table>
+
+  <h2>4. Draft Replies Needed (8)</h2>
+  <div class="reply-box"><b>Imran (17:00 - NEW):</b> "Updated your order to 2 kg Red Velvet for tomorrow (pickup), Imran! Your revised total is Rs 1,900."</div><div class="reply-box"><b>Neha (17:20 - NEW):</b> "Hi Neha! I've hit my 4 kg daily cake baking limit for tomorrow (Thu 17 Dec). Can I deliver your 1 kg chocolate truffle cake on Friday, 18 Dec instead? Total is Rs 880 (incl. Rs 80 delivery)."</div><div class="reply-box"><b>Rohit (17:45 - NEW):</b> "Received your full payment of Rs 1,145, Rohit! Your order is confirmed for Friday delivery to HSR."</div><div class="reply-box"><b>Farhan (09:40):</b> "Hi Farhan! Could you please remind me what you ordered last time and which day/mode you need it for?"</div><div class="reply-box"><b>Sneha (10:30):</b> "Hi Sneha! Let me know which item you're looking for so I can check if I can make a gluten-free version for you."</div><div class="reply-box"><b>Anjali (13:05):</b> "No problem at all, Anjali! I have cancelled your 1 kg chocolate truffle cake for tomorrow."</div><div class="reply-box"><b>Kiran (14:30):</b> "Hi Kiran, I need 24 hours' notice for orders so I can't deliver today at 7 PM. Would tomorrow work instead?"</div><div class="reply-box"><b>Kavya (16:10):</b> "Received Rs 1,000 on GPay, Kavya! Your order for tomorrow is confirmed. Balance due on delivery: Rs 1,088."</div>
+</div>
+</body>
+</html>
